@@ -24,31 +24,31 @@ Welcome to the learnPipeline wiki!
 ## Back-End Development
 
 ### Linux
-- [Linux]
-- [Linux]
-- [Linux]
+- [Linux11]
+- [Linux12]
+- [Linux13]
 
 ### Linux2
-- [Linux]
-- [Linux]
-- [Linux]
+- [Linux21]
+- [Linux22]
+- [Linux23]
 
 ### Linux3
-- [Linux]
-- [Linux]
-- [Linux]
+- [Linux31]
+- [Linux32]
+- [Linux33]
 
 ### Linux4
-- [Linux]
-- [Linux]
-- [Linux]
+- [Linux41]
+- [Linux42]
+- [Linux43]
 
 ### Linux5
-- [Linux]
-- [Linux]
-- [Linux]
+- [Linux51]
+- [Linux52]
+- [Linux53]
 
 ### Linux6
-- [Linux]
-- [Linux]
-- [Linux]
+- [Linux61]
+- [Linux62]
+- [Linux63]
